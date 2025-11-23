@@ -1,0 +1,125 @@
+[12:47:26] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.8+9-LTS; Eclipse Adoptium Temurin-21.0.8+9) on Windows 11 10.0 (amd64)
+[12:47:26] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.8-60-main@29c8822 (2025-09-06T21:49:13Z) for Minecraft 1.21.8
+[12:47:27] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[12:47:27] [Paper Plugin Remapper Thread - 2/INFO]: [PluginRemapper] Remapping plugin 'plugins\Dynmap-3.7-beta-10-spigot.jar'...
+[12:47:29] [Paper Plugin Remapper Thread - 2/INFO]: [PluginRemapper] Done remapping plugin 'plugins\Dynmap-3.7-beta-10-spigot.jar' in 1978ms.
+[12:47:29] [ServerMain/INFO]: [PluginInitializerManager] Initialized 3 plugins
+[12:47:29] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (3):
+ - ChatControl (5.9.6), ProtocolLib (5.4.0), dynmap (3.7-SNAPSHOT-991)
+[12:47:33] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[12:47:34] [ServerMain/INFO]: Loaded 1407 recipes
+[12:47:34] [ServerMain/INFO]: Loaded 1520 advancements
+[12:47:34] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[12:47:35] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 269,4ms
+[12:47:35] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[12:47:35] [Server thread/INFO]: Loading properties
+[12:47:35] [Server thread/INFO]: This server is running Paper version 1.21.8-60-main@29c8822 (2025-09-06T21:49:13Z) (Implementing API version 1.21.8-R0.1-SNAPSHOT)
+[12:47:35] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[12:47:35] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[12:47:35] [Server thread/INFO]: Using 4 threads for Netty based IO
+[12:47:37] [Server thread/INFO]: [MoonriseCommon] Paper is using 5 worker threads, 1 I/O threads
+[12:47:37] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[12:47:37] [Server thread/INFO]: Default game type: SURVIVAL
+[12:47:37] [Server thread/INFO]: Generating keypair
+[12:47:37] [Server thread/INFO]: Starting Minecraft server on *:25565
+[12:47:37] [Server thread/INFO]: Using default channel type
+[12:47:37] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[12:47:37] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[12:47:38] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.4.0
+[12:47:40] [Server thread/INFO]: [dynmap] Loading server plugin dynmap v3.7-SNAPSHOT-991
+[12:47:40] [Server thread/INFO]: [dynmap] version=1.21.8-60-29c8822 (MC: 1.21.8)
+[12:47:40] [Server thread/INFO]: [dynmap] Mod Support API available
+[12:47:40] [Server thread/INFO]: [ChatControl] Loading server plugin ChatControl v5.9.6
+[12:47:40] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[12:47:40] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.4.0
+[12:47:40] [Server thread/INFO]: Preparing level "world"
+[12:47:41] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[12:47:42] [Server thread/INFO]: Preparing spawn area: 0%
+[12:47:42] [Server thread/INFO]: Preparing spawn area: 0%
+[12:47:42] [Server thread/INFO]: Preparing spawn area: 0%
+[12:47:43] [Server thread/INFO]: Preparing spawn area: 0%
+[12:47:43] [Server thread/INFO]: Time elapsed: 1586 ms
+[12:47:43] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[12:47:43] [Server thread/INFO]: Preparing spawn area: 0%
+[12:47:43] [Server thread/INFO]: Time elapsed: 205 ms
+[12:47:43] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[12:47:43] [Server thread/INFO]: Preparing spawn area: 0%
+[12:47:43] [Server thread/INFO]: Time elapsed: 141 ms
+[12:47:43] [Server thread/INFO]: [dynmap] Enabling dynmap v3.7-SNAPSHOT-991
+[12:47:43] [Server thread/INFO]: [dynmap] Added 21 custom biome mappings
+[12:47:43] [Server thread/INFO]: [dynmap] Using Bukkit Permissions (superperms) for access control
+[12:47:43] [Server thread/INFO]: [dynmap] Web interface permissions only available for online users
+[12:47:44] [Server thread/INFO]: [dynmap] Extracted files upgraded
+[12:47:44] [Server thread/INFO]: [dynmap] Mod Support processing completed
+[12:47:47] [Server thread/INFO]: [dynmap] Loaded 27 shaders.
+[12:47:47] [Server thread/INFO]: [dynmap] Loaded 83 perspectives.
+[12:47:47] [Server thread/INFO]: [dynmap] Loaded 22 lightings.
+[12:47:47] [Server thread/INFO]: [dynmap] Starting enter/exit processing
+[12:47:47] [Dynmap Render Thread/INFO]: [dynmap] Finish marker initialization
+[12:47:48] [Server thread/INFO]: [dynmap] Web server started on address 0.0.0.0:8123
+[12:47:48] [Server thread/INFO]: [dynmap] version 3.7-SNAPSHOT-991 is enabled - core version 3.7-SNAPSHOT-1002
+[12:47:48] [Server thread/INFO]: [dynmap] For support, visit our Discord at https://discord.gg/s3rd5qn
+[12:47:48] [Server thread/INFO]: [dynmap] For news, visit https://reddit.com/r/Dynmap or follow https://universeodon.com/@dynmap
+[12:47:48] [Server thread/INFO]: [dynmap] To report or track bugs, visit https://github.com/webbukkit/dynmap/issues
+[12:47:48] [Server thread/INFO]: [dynmap] If you'd like to donate, please visit https://www.patreon.com/dynmap or https://ko-fi.com/michaelprimm
+[12:47:48] [Server thread/INFO]: [dynmap] Loaded 3 maps of world 'world'.
+[12:47:48] [Server thread/INFO]: [dynmap] Loaded 2 maps of world 'world_nether'.
+[12:47:48] [Server thread/INFO]: [dynmap] Loaded 2 maps of world 'world_the_end'.
+[12:47:48] [Server thread/INFO]: [dynmap] Enabled
+[12:47:48] [Server thread/INFO]: [ChatControl] Enabling ChatControl v5.9.6
+[12:47:48] [Server thread/INFO]: Hooked into: ProtocolLib (Packet Features)
+[12:47:48] [Server thread/INFO]: Starting checker listener with NORMAL priority
+[12:47:48] [Server thread/INFO]: [spark] Starting background profiler...
+[12:47:48] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[12:47:49] [Server thread/INFO]: Done preparing level "world" (8.852s)
+[12:47:49] [Server thread/INFO]: Running delayed init tasks
+[12:47:49] [Server thread/INFO]: Done (23.323s)! For help, type "help"
+[12:50:39] [User Authenticator #0/INFO]: UUID of player Emma52007 is 0663f3c7-ef3f-4ee5-bbe8-d4ff45644634
+[12:50:39] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [ChatControl, ProtocolLib]
+[12:50:39] [Server thread/INFO]: Emma52007 joined the game
+[12:50:39] [Server thread/INFO]: Emma52007[/192.168.86.241:63271] logged in with entity id 87 at ([world]6.368568639542351, 79.0, 94.79360464778676)
+[12:51:25] [Dynmap Render Thread/INFO]: [dynmap] Loading default resource pack
+[12:58:25] [Server thread/INFO]: Emma52007 lost connection: Disconnected
+[12:58:25] [Server thread/INFO]: Emma52007 left the game
+[12:58:31] [Server thread/INFO]: Unknown or incomplete command, see below for error
+quit<--[HERE]
+[12:58:34] [Server thread/INFO]: Stopping the server
+[12:58:34] [Server thread/INFO]: Stopping server
+[12:58:34] [Server thread/INFO]: [ChatControl] Disabling ChatControl v5.9.6
+[12:58:34] [Server thread/INFO]: [dynmap] Disabling dynmap v3.7-SNAPSHOT-991
+[12:58:35] [Server thread/INFO]: [dynmap] Unloaded 11 components.
+[12:58:35] [Server thread/INFO]: [dynmap] Stopping map renderer...
+[12:58:35] [Server thread/INFO]: [dynmap] Saved 82 pending tile renders in world 'world'
+[12:58:35] [Server thread/INFO]: [dynmap] Disabled
+[12:58:35] [Server thread/INFO]: [ProtocolLib] Disabling ProtocolLib v5.4.0
+[12:58:35] [Server thread/INFO]: Saving players
+[12:58:35] [Server thread/INFO]: Saving worlds
+[12:58:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Saved 50 block chunks, 188 entity chunks, 0 poi chunks in world 'world' in 0,15s
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[12:58:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 2 entity chunks, 0 poi chunks in world 'world_nether' in 0,03s
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[12:58:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 10 entity chunks, 0 poi chunks in world 'world_the_end' in 0,03s
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[12:58:35] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[12:58:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[12:58:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[12:58:35] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[12:58:35] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[12:58:35] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[12:58:35] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[12:58:35] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[12:58:35] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

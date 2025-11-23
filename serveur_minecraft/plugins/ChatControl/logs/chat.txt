@@ -1,0 +1,26 @@
+[27.10.2025 11:30:39] [CMD] Emma52007: /tellraw @a {"text":"➡ Clique ici pour visiter mon GitHub : emma520075/scripts_archi","color":"green","bold":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}
+[27.10.2025 11:31:31] [CMD] Emma52007: /tellraw @a {"text":"➡ Clique ici pour visiter mon GitHub : emma520075/scripts_archi","color":"green","bold":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}
+[27.10.2025 11:39:57] [CMD] Emma52007: /tellraw @a {"text":"➡ Clique ici pour visiter mon GitHub : emma520075/scripts_archi","color":"green","bold":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}
+[27.10.2025 11:59:00] [CMD] Emma52007: /tellr
+[27.10.2025 12:01:52] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue sur le serveur ! Visitez mon GitHub: ","color":"green","extra":[{"text":"emma520075","color":"blue","bold":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}]}
+[27.10.2025 12:02:24] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue sur le serveur ! Visitez mon GitHub: ","color":"green","extra":[{"text":"emma520075","color":"blue","bold":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}]}
+[27.10.2025 12:16:11] [CMD] Emma52007: /tellraw @a {"text":"emma520075","color":"green","bold":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075"}}
+[27.10.2025 12:17:13] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue sur mon serveur ! ","color":"green","bold":true,"extra":[{"text":"Visitez mon GitHub","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}]}
+[27.10.2025 12:24:12] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue sur mon serveur ! ","color":"green","bold":true,"extra":[{"text":"Visitez mon GitHub","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}]}
+[27.10.2025 12:24:41] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue sur mon serveur ! ","color":"green","bold":true,"extra":[{"text":"Visitez mon GitHub","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}]}
+[27.10.2025 12:24:49] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue sur mon serveur ! ","color":"green","bold":true,"extra":[{"text":"Visitez mon GitHub","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}]}
+[27.10.2025 12:24:59] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue sur mon serveur ! ","color":"green","bold":true,"extra":[{"text":"Visitez mon GitHub","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}]}
+[27.10.2025 12:25:07] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue sur mon serveur ! ","color":"green","bold":true,"extra":[{"text":"Visitez mon GitHub","color":"aqua","underlined":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}]}
+[27.10.2025 12:27:02] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue ! Visitez mon GitHub: https://github.com/emma520075/scripts_archi","color":"green"}
+[27.10.2025 12:30:02] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue ! Visitez mon GitHub: https://github.com/emma520075/scripts_archi","color":"green"}
+[27.10.2025 12:33:33] [CMD] Emma52007: /tellraw @a {"text":"Cliquez ici pour recevoir un cadeau.","clickEvent":{"action":"run_command","value":"/give @p minecraft:diamond 1"}}
+[27.10.2025 12:34:40] Emma52007: tellraw @a <raw json message: json>
+[27.10.2025 12:34:46] Emma52007: tellraw @a "E"
+[27.10.2025 12:34:48] [CMD] Emma52007: /tellraw @a {"text":"Cliquez ici pour recevoir un cadeau.","clickEvent":{"action":"run_command","value":"/give @p minecraft:diamond 1"}}
+[27.10.2025 12:34:52] [CMD] Emma52007: /tellraw @a {"text":"Cliquez ici pour recevoir un cadeau.","clickEvent":{"action":"run_command","value":"/give @p minecraft:diamond 1"}}
+[27.10.2025 12:34:56] [CMD] Emma52007: /tellraw @a {"text":"emma520075","color":"green","bold":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075"}}
+[27.10.2025 12:36:33] Emma52007: {text:"Bienvenue ! Visitez mon GitHub: ",color:"dark_green",click_event:{action:"open_url",url:"https://github.com/emma520075/scripts_archi"}}
+[27.10.2025 12:36:37] Emma52007: {text:"Bienvenue ! Visitez mon GitHub: ",color:"dark_green",click_event:{action:"open_url",url:"https://github.com/emma520075/scripts_archi"}}
+[27.10.2025 12:38:12] [CMD] Emma52007: /tellraw @a {text:"Bienvenue ! Visitez mon GitHub: ",color:"dark_green",click_event:{action:"open_url",url:"https://github.com/emma520075/scripts_archi"}}
+[27.10.2025 12:38:16] [CMD] Emma52007: /tellraw @a {text:"Bienvenue ! Visitez mon GitHub: ",color:"dark_green",click_event:{action:"open_url",url:"https://github.com/emma520075/scripts_archi"}}
+[27.10.2025 12:38:57] [CMD] Emma52007: /tellraw @a {"text":"Bienvenue sur le serveur ! Visitez mon GitHub: ","color":"green","extra":[{"text":"emma520075","color":"blue","bold":true,"clickEvent":{"action":"open_url","value":"https://github.com/emma520075/scripts_archi"}}]}
