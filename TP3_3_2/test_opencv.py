@@ -1,3 +1,22 @@
+"""
+Nom        : test_opencv.py
+Rôle       : Détection en temps réel des visages et des yeux via webcam
+Auteur     : Emma BARETS (inspiré du code fourni par le professeur / annexe du cours)
+Version    : V0.1 du 13/11/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances: OpenCV (cv2)
+Usage      :
+    - Lancer le script
+    - Une fenêtre s'ouvre avec le flux vidéo de la webcam
+    - Les visages sont entourés de rectangles verts
+    - Les yeux détectés dans la moitié supérieure du visage sont entourés de rectangles bleus
+    - Appuyer sur "q" pour quitter
+Description:
+    Ce script capture la vidéo depuis la webcam, détecte les visages et les yeux
+    avec les classificateurs Haar de OpenCV et affiche le résultat en temps réel.
+"""
+
+
 import cv2
 
 # Chargement des modèles d'apprentissages

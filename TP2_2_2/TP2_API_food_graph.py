@@ -1,3 +1,15 @@
+"""
+Nom        : TP2_API_food_graph.py
+Rôle       : Récupération des produits alimentaires via l'API Open Food Facts
+             et génération d'un graphique interactif de la teneur en sucre
+Auteur     : Emma BARETS
+Version    : V0.1 du 18/10/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances: requests, pandas, plotly
+Usage      : Créer un DataFrame à partir des données de l'API, nettoyer les informations,
+             puis générer un graphique interactif 'sucre_produits.html' avec Plotly
+"""
+
 import requests  # pour envoyer des requêtes HTTP à l'API Open Food Facts
 import pandas as pd  # pour manipuler les données sous forme de DataFrame
 from plotly.graph_objs import Bar  # pour créer des graphiques en barres avec Plotly

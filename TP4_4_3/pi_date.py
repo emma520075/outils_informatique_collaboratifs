@@ -1,3 +1,15 @@
+"""
+Nom        : pi_date.py
+Rôle       : Script Streamlit pour rechercher une date dans les décimales de Pi,
+             calculer le jour de naissance et effectuer des test sur Pi
+Auteur     : Emma BARETS
+Version    : V0.1 du 02/12/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances: streamlit, datetime et nécessite le fichier one-million.txt dans le même dossier
+Usage      : Lancer avec Streamlit : streamlit run pi_date.py
+"""
+
+
 import streamlit as st
 from datetime import datetime
 

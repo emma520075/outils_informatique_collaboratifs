@@ -1,8 +1,12 @@
 """
-API Médicaments Français - FastAPI 
-Source des données : Base de Données Publique des Médicaments (BDPM) - data.gouv.fr
-Licence : Licence Ouverte
-Description :
+Nom        : TP3_API_medoc.py
+Rôle       : API FastAPI pour consulter les médicaments français
+Auteur     : Emma BARETS
+Version    : V0.1 du 27/10/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances: fastapi, json et d'avoir le fichier medicaments.json dans le même dossier.
+Usage      : Fournir les routes /medicaments et /medicaments/{nom} pour interroger les données de médicaments
+Description:
     Cette API permet de consulter un jeu de données de médicaments français.
     Les données sont stockées dans un fichier JSON généré à partir des fichiers bruts
     téléchargés depuis la BDPM.

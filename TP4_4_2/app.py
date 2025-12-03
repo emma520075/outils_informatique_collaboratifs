@@ -1,3 +1,20 @@
+"""
+Nom        : app.py
+Rôle       : Interface web pour modifier les métadonnées GPS des images et visualiser des lieux sur une carte
+Auteur     : Emma BARETS (inspiré du TP du professeur / annexe du cours)
+Version    : V0.1 du 21/11/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances: streamlit, PIL, piexif, pandas, folium, streamlit_folium
+Usage      :
+    - Lancer le script avec Streamlit : streamlit run app.py
+    - Charger une image pour afficher ses métadonnées EXIF
+    - Modifier les coordonnées GPS et sauvegarder l'image modifiée
+    - Visualiser les lieux visités sur une carte interactive
+Description:
+    Ce script permet de manipuler les métadonnées EXIF GPS d'une image et de visualiser
+    plusieurs lieux sur une carte 
+"""
+
 import streamlit as st        # Pour créer l'interface web interactive
 from PIL import Image         # Pour manipuler les images 
 import piexif                 # Pour lire et modifier les métadonnées EXIF des images

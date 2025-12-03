@@ -1,3 +1,17 @@
+"""
+Nom        : TP3_fast_API.py
+Rôle       : Convertit un fichier texte contenant des spécialités (médicaments) en fichier JSON
+Auteur     : Emma BARETS
+Version    : V0.1 du 01/11/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances: csv, json et nécessite le fichier specialites.txt dans le même dossier.
+Usage      : Lire 'specialites.txt' et générer 'medicaments.json' limité aux 50 premiers enregistrements
+Description:
+    Ce script lit le fichier TXT des spécialités médicamenteuses fourni par la BDPM.
+    Il crée un fichier JSON contenant les 50 premiers médicaments avec leurs informations.
+"""
+
+
 import csv
 import json
 

@@ -1,3 +1,21 @@
+"""
+Nom        : detection.py
+Rôle       : API FastAPI pour détecter visages et yeux sur des images
+Source     : Emma BARETS / Inspiré du code fourni par le professeur / annexe du cours
+Version    : V0.1 du 10/11/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances: fastapi, pydantic, numpy, opencv-python
+Usage      : 
+    - POST /face-detection avec UploadFile pour détecter les visages
+    - POST /eye-detection avec UploadFile pour détecter les yeux
+Description:
+    Ce script propose deux routes POST permettant de détecter :
+    1) Les visages dans une image
+    2) Les yeux dans une image (en détectant d'abord les visages)
+    Les coordonnées détectées sont renvoyées sous forme de listes de tuples (x, y, w, h).
+"""
+
+
 from typing import List, Tuple
 import cv2
 import numpy as np

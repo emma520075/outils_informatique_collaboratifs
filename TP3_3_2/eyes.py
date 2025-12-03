@@ -1,3 +1,19 @@
+"""
+Nom        : eyes.py
+Rôle       : Détection automatique de visages et d'yeux dans un dossier d'images
+Auteur     : Emma BARETS
+Version    : V0.1 du 11/11/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances: OpenCV (cv2), os
+Usage      :
+    - Placer les images dans le dossier "images_input"
+    - Les résultats avec rectangles dessinés seront enregistrés dans "images_output"
+Description:
+    Parcourt toutes les images d'un dossier, détecte les visages et les yeux avec
+    les classificateurs Haar de OpenCV, et sauvegarde les images traitées.
+    Les visages sont entourés de rectangles verts et les yeux de rectangles bleus.
+"""
+
 import cv2
 import os
 

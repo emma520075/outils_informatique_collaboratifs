@@ -1,3 +1,13 @@
+"""
+Nom        : TP2_API_food.py
+Rôle       : Récupération et analyse de données nutritionnelles via l'API Open Food Facts
+Auteur     : Emma BARETS
+Version    : V0.1 du 16/10/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances : requests, pandas
+Usage      : Récupérer les produits d'une catégorie, nettoyer les données et calculer les moyennes de sucre et énergie par catégorie
+"""
+
 import requests      # Pour envoyer des requêtes HTTP à l'API
 import pandas as pd  # Pour manipuler les données sous forme de tableau
 

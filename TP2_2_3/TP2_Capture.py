@@ -1,3 +1,18 @@
+"""
+Nom        : TP2_Capture.py
+Rôle       : Récupère les données nutritionnelles via l'API OpenFoodFacts,
+             puis automatise Firefox avec Selenium pour faire des captures d'écrans
+             de plusieurs sites web et génère les métadonnées correspondantes.
+Auteur     : Emma BARETS
+Version    : V0.1 du 19/10/2025
+Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
+Dépendances: requests, json, time, selenium, PIL, geckodriver et il faut que les fichiers api_result.json et metadata.json soient dans le même dossier.
+Usage      : 
+    - Générer un fichier api_result.json avec les données d'un produit OpenFoodFacts
+    - Générer des captures d'écran des sites listés dans 'urls'
+    - Générer un fichier metadata.json contenant titre, URL et nom du screenshot
+"""
+
 import json  # Pour sauvegarder et lire des fichiers JSON
 import time  # Attente du chargement des pages)
 import requests  # Pour effectuer les requêtes HTTP vers l'API
