@@ -4,7 +4,7 @@ Rôle       : Récupère les données nutritionnelles via l'API OpenFoodFacts,
              puis automatise Firefox avec Selenium pour faire des captures d'écrans
              de plusieurs sites web et génère les métadonnées correspondantes.
 Auteur     : Emma BARETS
-Version    : V0.1 du 19/10/2025
+Version    : V0.1 du 24/10/2025
 Licence    : Réalisé dans le cadre du cours Outils Informatiques Collaboratifs
 Dépendances: requests, json, time, selenium, PIL, geckodriver et il faut que les fichiers api_result.json et metadata.json soient dans le même dossier.
 Usage      : 
